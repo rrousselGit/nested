@@ -1,3 +1,8 @@
+## Unreleased
+
+- Drop unused `package:flutter/material.dart` import (widgets APIs only).
+- Allow Dart 3 in the SDK constraint.
+
 ## 1.0.0
 
 First stable release of Nested (with null safety)
